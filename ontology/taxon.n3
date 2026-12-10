@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/rhipidura-leucophrys> a eco:AvianSpecimen ;
+    dct:title "Willie wagtail (Rhipidura leucophrys)" ;
+    dwc:scientificName "Rhipidura leucophrys" ;
+    dwc:vernacularName "Willie wagtail" ;
+    dwc:order "Passeriformes" ;
+    dwc:family "Rhipiduridae" ;
+    eco:bodyPlan "passerine_horizontal_tail_wag" ;
+    eco:bodyLengthM "0.2"^^xsd:decimal ;
+    eco:spanM "0.28"^^xsd:decimal ;
+    eco:adultMassKg "0.02"^^xsd:decimal ;
+    eco:groundContact "toe_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/rhipidura-leucophrys#socket_toe_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/rhipidura-leucophrys#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/rhipidura-leucophrys#socket_gaze> .

@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.03513000160455704,
+      0.12182062864303589,
+      0.09658999741077423
+    ],
+    "bounds_min": [
+      -0.03513000160455704,
+      0.0,
+      -0.14007000625133514
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.3884586989879608,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.060910314321517944,
+      -0.021740004420280457
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 22,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.3884586989879608,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 11808,
+    "vertex_count": 5986,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 188544,
+    "path": "\\\\?\\C:\\github\\eco-intent\\rhipidura-leucophrys\\dist\\rhipidura-leucophrys.10d",
+    "sha256": "2b54a5b8bfe1ec092db50b394a8180fa4d5d8b1ea121947bf952e61e5d070f35"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 126946,
+      "camera_distance_applied": 0.3884586989879608,
+      "camera_distance_requested": 0.3884586989879608,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.060910314321517944,
+        -0.021740004420280457
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "89c88b69784931049b72cd3167048b908590aa34a4dfae772a96c29c56578e07",
+      "width": 2048
+    },
+    {
+      "bytes": 138029,
+      "camera_distance_applied": 0.3884586989879608,
+      "camera_distance_requested": 0.3884586989879608,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.060910314321517944,
+        -0.021740004420280457
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "b385a10917e4526aafef4b39b602e10db7e3fd099b4c39b69fa316b4a96f962e",
+      "width": 2048
+    },
+    {
+      "bytes": 132010,
+      "camera_distance_applied": 0.3884586989879608,
+      "camera_distance_requested": 0.3884586989879608,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.060910314321517944,
+        -0.021740004420280457
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "c4dfceec774aaed3a3ba790709533f7350e6aa1d83042f78ccbeda6026556127",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-20",
+  "slug": "rhipidura-leucophrys",
+  "inspected_by_generator": false
+}
