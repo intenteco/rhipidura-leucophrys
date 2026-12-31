@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/rhipidura-leucophrys",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/rhipidura-leucophrys",
   "slug": "rhipidura-leucophrys",
   "title": "Willie wagtail (Rhipidura leucophrys)",
   "source_repo": "eco-intent",

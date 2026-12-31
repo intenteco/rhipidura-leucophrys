@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 188544,
-    "path": "\\\\?\\C:\\github\\eco-intent\\rhipidura-leucophrys\\dist\\rhipidura-leucophrys.10d",
+    "path": "\\/?/<workspace>/eco-intent\\rhipidura-leucophrys/dist\\rhipidura-leucophrys.10d",
     "sha256": "2b54a5b8bfe1ec092db50b394a8180fa4d5d8b1ea121947bf952e61e5d070f35"
   },
   "textures": {
