@@ -19,7 +19,7 @@
       0.060910314321517944,
       -0.021740004420280457
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 22,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11808,
     "vertex_count": 5986,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 188544,
-    "path": "\\/?/<workspace>/eco-intent\\rhipidura-leucophrys/dist\\rhipidura-leucophrys.10d",
-    "sha256": "2b54a5b8bfe1ec092db50b394a8180fa4d5d8b1ea121947bf952e61e5d070f35"
+    "bytes": 1791552,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\rhipidura-leucophrys\\subd\\export\\rhipidura-leucophrys-pbr.10d",
+    "sha256": "aae259acd06e0890ba9ffa0d35469d8ed5a5af6e3d337e5fd77c10c44f07c2f9"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 126946,
+      "bytes": 4787154,
       "camera_distance_applied": 0.3884586989879608,
       "camera_distance_requested": 0.3884586989879608,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "89c88b69784931049b72cd3167048b908590aa34a4dfae772a96c29c56578e07",
+      "sha256": "6db8a585399c156a8a97e7d35eef851896d1136bc1f3d361be6bd0d876e90659",
       "width": 2048
     },
     {
-      "bytes": 138029,
+      "bytes": 4770457,
       "camera_distance_applied": 0.3884586989879608,
       "camera_distance_requested": 0.3884586989879608,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "b385a10917e4526aafef4b39b602e10db7e3fd099b4c39b69fa316b4a96f962e",
+      "sha256": "dd920541d62ee3f21bde4e9ac58fd17662ecf5fc85591c8f6d1ea9c94872e2e0",
       "width": 2048
     },
     {
-      "bytes": 132010,
+      "bytes": 4748759,
       "camera_distance_applied": 0.3884586989879608,
       "camera_distance_requested": 0.3884586989879608,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c4dfceec774aaed3a3ba790709533f7350e6aa1d83042f78ccbeda6026556127",
+      "sha256": "533f64ccf1c19d23c6bb4d927c8507c7aa1527d5f76fb350369208f0e15eba42",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-20",
-  "slug": "rhipidura-leucophrys",
-  "inspected_by_generator": false
+  ]
 }
