@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1312128,
-    "path": "\\\\?\\C:\\github\\eco-intent\\rhipidura-leucophrys\\dist\\rhipidura-leucophrys-pbr.10d",
+    "path": "rhipidura-leucophrys/dist/rhipidura-leucophrys-pbr.10d",
     "sha256": "c3b48dee1f0c930268a360c00675d2da040a7b2a8bf1c37bcccb54eb03cca147"
   },
   "textures": {
     "asset_key": "outputs/rhipidura-leucophrys-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\rhipidura-leucophrys\\dist\\rhipidura-leucophrys.hmc",
+    "hmc_path": "rhipidura-leucophrys/dist/rhipidura-leucophrys.hmc",
     "hmc_sha256": "6c82a35f54f16230d518258f2dd8e182bcaa845b902376e187c28a4c3fc7ce71",
     "requested": 2,
     "resident": 2
